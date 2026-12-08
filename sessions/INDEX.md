@@ -1,6 +1,7 @@
 # 会话摘要索引（自动生成，勿手改）
 
 - 2026-12-09 [lab] 查询服务器内存和CPU — 在 boya-server 上只读运行 free -h 和 nproc，得到内存 15Gi 总量、CPU 4 核。 → sessions/2026-12-09_dbca616a.md
+- 2026-12-09 [lab] 决策大脑GPU成本研究 — 12-09 夜间完成决策大脑 GPU 成本与三层架构研究报告并存档，结论是先不买硬件，先做 $0 实验；尚无购买决定。 (未收尾 3) → sessions/2026-12-09_bb21f80e.md
 - 2026-12-09 [lab] 打招呼与状态提示 — 用户只发了 hello，Claude 回复并列出待查项（SN101 miner 状态、未提交文件、几个 MCP 连接失败），尚未开始具体任务。 → sessions/2026-12-09_b8b32947.md
 - 2026-12-09 [-tmp-cc-mcp-test-ws-demo] 创建并运行 hello.py — 在 demo 目录创建 hello.py 并用 python3 运行，输出 "hello from muse"，任务已完成。 → sessions/2026-12-09_a719984d.md
 - 2026-12-09 [lab] 每日创业点子简报可行性评审 — 用户让 Claude 只读评审 12-08 每日创业点子简报，Claude 已给出前几条点子的结论（救援 vibe-coding 应用=修改后可做，演唱会票务提醒=放弃），第三条之后输出被截断。 (未收尾 2) → sessions/2026-12-09_38f43bb5.md
