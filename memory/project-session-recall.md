@@ -19,3 +19,5 @@ Built 2026-10-28 at the user's request after trying Meta's Muse: they like openi
 - Known gaps: open items are not auto-closed when a later session resolves them (14-day window only); digests are model-written, verify details against the original before relying on them.
 
 Related: [[reference-memory-sync]], design notes in ~/claude-memory/DESIGN.md §12.
+
+- 2026-12-09: the 30-min digest cron on boya-server is DISABLED (user stopped all cron); new sessions are no longer digested until it is re-enabled. See [[reference-home-server]].

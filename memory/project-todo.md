@@ -15,3 +15,5 @@ Set up 2026-10-17 at the user's request (they keep forgetting things).
 - Habit nudges: crontab `remind.py say "<text>"`; 23:15 SGT nose rinse (user sleeps after 23:30) before brushing (haze, added 2026-10-17, remove when air improves).
 - Frequency was Claude's choice (once a day); user said "你看着办". Change it if the user asks.
 - Items added on the Mac reach the reminder only after that session's SessionEnd push.
+
+**Stopped 2026-12-09 (user: all done, stop to-dos):** all 10 open items moved to Done (done:2026-12-09 actual:?), #1/#2 monthly copies NOT created (user: stop completely), digest + lastcall cron lines disabled. Details/restore: [[reference-home-server]].

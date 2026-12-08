@@ -12,3 +12,5 @@ User asked 2026-10-17 for regular cleanup of all scheduled jobs on boya-server +
 - ~/lab repo has NO remote yet (as of 2026-10-17); code committed locally only (.gitignore excludes data, .env, venvs, nested repos). User will create a GitHub repo and tell the name (to-do #12). insider-signals-mcp has no commits/remote either.
 - Third-party clones ignored by the report: subnets/tag101, subnets/bittensor-conversation-genome-project, VPS ~/data-universe.
 - git identity for commits: boya <li0003ya@e.ntu.edu.sg> (set per repo; tech-digest lacked it).
+
+- 2026-12-09: weekly report cron disabled with all other boya-server cron at the user's request; see [[reference-home-server]].
