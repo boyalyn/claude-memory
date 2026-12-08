@@ -13,7 +13,7 @@
 - [Odd-lot tenders](project-oddlot.md) — dropped: ~2% spreads and 30% gross US withholding for this user
 - [Tech digest](project-tech-digest.md) — news digest + chat + learned profile + 👍/👎, /sources, /time (bot schedules itself; systemd timer disabled), bot @boya_assist_bot
 - [VPS proxy](reference-vps-proxy.md) — Xray VLESS+Reality on the VPS (bound to public IP only, for Funnel); secrets server-only; microsoft.com target fails
-- [Home server](reference-home-server.md) — boya-server on LAN (N100/16GB): Remote Control "home-lab"; since 2026-12-09 all cron, desire-lab, sn101-judge, shopping-mcp stopped (restore steps inside); login expires ~monthly
+- [Home server](reference-home-server.md) — boya-server on LAN (N100/16GB): Remote Control "home-lab"; since 2026-12-09 all cron except session digests, desire-lab, sn101-judge, shopping-mcp stopped (restore steps inside); login expires ~monthly
 - [MCP servers](project-mcp-servers.md) — monorepo ~/Projects/mcp-servers; travel MCP (SerpApi) working end-to-end via Tailscale Funnel connector
 - [Tailscale](reference-tailscale.md) — personal tailnet via GitHub (not NTU email); hetzner-de Funnel; pkill pitfall
 - [Forward paper test](project-forward-test.md) — Form 4 + health-filter paper test on VPS since 2026-10-08, bot /forward, rule frozen
@@ -43,5 +43,5 @@
 - [Housekeeping](project-housekeeping.md) — weekly read-only server report (cron disabled 2026-12-09); "处理周检" flow; lab repo has no remote yet
 - [Flight watch](project-flight-watch.md) — ended 2026-10-26: outbound ticket bought, JL80/JL82 cron removed
 - [Japan trip 2026-11](project-japan-trip-2026-11.md) — 11-08..15; Tokyo Richmond + Kyoto The Gate + return flight booked; Osaka hotel open; trackers #12,#13
-- [Session recall](project-session-recall.md) — auto session digests (cron, Sonnet; cron disabled 2026-12-09) + SessionStart recent-sessions injection + recall.py search; Mac not covered yet
+- [Session recall](project-session-recall.md) — auto session digests (cron, Sonnet; failed 11-25..12-08 on expired login, running again) + SessionStart recent-sessions injection + recall.py search; Mac not covered yet
 - [SN101 rebuilt crowd sync](feedback-sn101-update-crowd.md) — update crowd2.py / judge /snapeval whenever real-crowd findings change; re-check conclusions

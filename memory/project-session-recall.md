@@ -20,4 +20,4 @@ Built 2026-10-28 at the user's request after trying Meta's Muse: they like openi
 
 Related: [[reference-memory-sync]], design notes in ~/claude-memory/DESIGN.md §12.
 
-- 2026-12-09: the 30-min digest cron on boya-server is DISABLED (user stopped all cron); new sessions are no longer digested until it is re-enabled. See [[reference-home-server]].
+- 2026-12-09: digest cron briefly disabled with all cron, then RE-ENABLED the same day at the user's request (the only active cron line). Digests had been failing since ~2026-11-25 with "OAuth session expired" (server Claude Code login lapsed); after re-login the backlog resumed. If digests stop again, check `claude auth status` on boya-server first. See [[reference-home-server]].
