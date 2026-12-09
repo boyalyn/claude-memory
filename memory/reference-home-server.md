@@ -33,3 +33,12 @@ Still running: claude-rc (Remote Control) and tailscaled (user unit, userspace; 
 ## Claude Code login expires about monthly
 2026-12-08 the server's Claude Code was logged out (session digests had been failing with OAuth expired since ~2026-11-25); re-logged with `claude auth login` over `ssh -t` (user pastes the code). ~/.claude/.credentials.json: refreshTokenExpiresAt ~1 month after login (2027-01-06 for this login); unknown whether refreshes extend it. Check with `claude auth status`. User was told about `claude setup-token` (1-year token) but per the note above setup-token can't do Remote Control.
 - git on the server has no global identity; for commits in ~/claude-memory reuse the last commit's author via `git -c user.name=... -c user.email=...`.
+
+## Local LLM: llama.cpp in ~/llm (2026-12-09, user asked to install + benchmark)
+- llama.cpp tag v1.1.1 built from source (CPU, -march=native, no curl) at ~/llm/llama.cpp/build/bin (llama-server, llama-bench, llama-cli). cmake/ninja live in a venv ~/llm/buildtools (no sudo needed). Model: ~/llm/models/Qwen3-4B-Q4_K_M.gguf (official Qwen repo, sha256 verified).
+- Measured Qwen3 4B Q4_K_M, 4 threads: generation ~7.2 t/s; prompt processing only ~15-17 t/s (a 1,500-token prompt took 103 s). llama-server with -c 8192 used ~5.3 GB RSS.
+- Short chat is fine, long prompts/RAG/agents are too slow here.
+- Runs as user service `llama-server.service` (~/.config/systemd/user, enabled, linger → starts at boot, Nice=10, Restart=on-failure): `--host 0.0.0.0 --port 8080 --alias qwen3-4b -c 8192 --parallel 1 --api-key-file ~/llm/api-key` (key file chmod 600; never paste the key into chat). OpenAI-compatible base URL http://192.168.1.65:8080/v1 (verified from the Mac over LAN; requests without the key get 401). Tailnet IP 100.91.204.122:8080 should work from the iPhone (tailscaled is userspace) but is unverified; the Mac is not in the tailnet. Tailscale Funnel only exposes :8766 (claude-code-mcp), not 8080. Idle RSS ~5.2 GB.
+- Stop/disable: `systemctl --user disable --now llama-server`.
+- Muse reaches it only through the `ask_local_llm` tool of [[project-claude-code-mcp]] (public via Funnel :8443, bearer token); port 8080 itself stays LAN/tailnet-only.
+- Pitfall: `ssh boya-server-home cat ~/llm/api-key` without quotes makes the Mac's zsh expand `~` to /Users/boyaliu → empty output. Quote remote paths: `ssh boya-server-home 'cat ~/llm/api-key'`.

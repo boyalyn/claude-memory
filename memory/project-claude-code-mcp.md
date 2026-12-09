@@ -1,0 +1,16 @@
+---
+name: project-claude-code-mcp
+description: Claude Code wrapped as a remote MCP server so Meta Muse can call it (custom connector); deployed on boya-server + public via Funnel :8443 on 2026-12-09
+metadata:
+  type: project
+---
+
+User asked 2026-12-09 to make Claude Code an interface Muse (Meta's agent app) can call.
+
+- Built `claude-code-mcp` (Python, mcp 2.3 MCPServer, streamable HTTP, stateless, bearer auth copied from [[project-mcp-servers]]). Tools: claude_code (start task, waits ≤50s), check_task (poll), cancel_task, list_tasks, list_projects. Runs `claude -p --output-format stream-json`, prompt via stdin, `--resume` for session_id, read_only → `--permission-mode plan`, default mode `auto`. Workspace = top-level folders of ~/lab.
+- Code: made in a throwaway scratch session folder; durable copy synced to boya-server `~/claude-code-mcp` (venv installed there). Not in ~/Projects/mcp-servers: moving the session into that repo was blocked by the auto-mode classifier, so it is standalone, which goes against the user's "all MCP servers in one repo" rule. Folding it in is still open.
+- Tested 2026-12-09 on boya-server against real Claude Code (temp workspace, localhost only): read-only Q&A, write+run in auto mode, resume all returned done; ~$0.06–0.07 equivalent per small task.
+- Deployed 2026-12-09 (user said "好，部署"): user systemd unit `claude-code-mcp` on boya-server (127.0.0.1:8766, config+token in ~/.config/claude-code-mcp/env mode 600, task records ~/.claude-code-mcp/tasks), Tailscale Funnel on **8443** → https://boya-server.tail8bd3c4.ts.net:8443/mcp (443 already has a tailnet-only serve → 127.0.0.1:8765 for shopping-mcp). Public test from the Mac: 401 without/wrong token, real read-only task done. Off switch: `tailscale --socket=$HOME/.local/share/tailscale/tailscaled.sock funnel --https=8443 off; systemctl --user disable --now claude-code-mcp`.
+- 2026-12-09 (user said "好，加上"): added tool `ask_local_llm(prompt, system?, max_tokens?=512, thinking?=false, wait_seconds?)` → llama-server on 127.0.0.1:8080 (see [[reference-home-server]]). Module claude_code_mcp/local_llm.py: stdlib urllib in a worker thread (mcp 2.3 ships httpx2, not httpx), streamed so cancel_task drops the connection; in-memory jobs with ids `l-…`; check_task/cancel_task route on the `l-` prefix, list_tasks merges both kinds. Reads ~/llm/api-key per call (LOCAL_LLM_* env vars, defaults fit the box). Server instructions tell Muse to use it only when the user asks for the local model. 17 tests pass (fake SSE llama-server in tests/test_local_llm.py). Verified through the public Funnel URL with the MCP SDK: direct answer in 6 s, poll path, list_tasks. Backup of the previous server copy: ~/claude-code-mcp.bak-20261209-pre-local-llm.tgz. The server copy has no git; this change was also made in a throwaway session folder.
+- Not yet done: adding the connector in Muse (user does it; token goes only into Muse's secure prompt).
+- Muse connector facts (third-party write-ups only, not Meta docs): no "add MCP server" form; you ask Muse in chat to create a custom connector with a public HTTPS streamable-HTTP URL; token entered in Muse's secure credential prompt; localhost/private networks unreachable (Muse runs on a Meta cloud VM). Tool-call timeout and non-443 ports are not documented.

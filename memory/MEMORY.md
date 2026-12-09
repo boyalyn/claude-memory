@@ -15,6 +15,7 @@
 - [VPS proxy](reference-vps-proxy.md) — Xray VLESS+Reality on the VPS (bound to public IP only, for Funnel); secrets server-only; microsoft.com target fails
 - [Home server](reference-home-server.md) — boya-server on LAN (N100/16GB): Remote Control "home-lab"; since 2026-12-09 all cron except session digests, desire-lab, sn101-judge, shopping-mcp stopped (restore steps inside); login expires ~monthly
 - [MCP servers](project-mcp-servers.md) — monorepo ~/Projects/mcp-servers; travel MCP (SerpApi) working end-to-end via Tailscale Funnel connector
+- [Claude Code MCP for Muse](project-claude-code-mcp.md) — Claude Code + ask_local_llm (llama-server Qwen3 4B) as remote MCP for Muse; boya-server + Funnel :8443, Muse side not added yet; standalone, not in mcp-servers
 - [Tailscale](reference-tailscale.md) — personal tailnet via GitHub (not NTU email); hetzner-de Funnel; pkill pitfall
 - [Forward paper test](project-forward-test.md) — Form 4 + health-filter paper test on VPS since 2026-10-08, bot /forward, rule frozen
 - [Memory sync](reference-memory-sync.md) — how memory syncs Mac↔boya-server via boyalyn/claude-memory: symlink rule, hooks, log, troubleshooting
