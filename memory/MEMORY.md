@@ -1,3 +1,4 @@
+- [讨论前提：不神秘化智能](feedback-operationalize-not-mystify.md) — 一切讨论的前提（用户 2026-12-10 定）："真的理解"是不可测量的伪命题；理解/判断力/直觉等词要拆成可测量的定义，不当解释的终点
 - [Autonomy and doc style](feedback-autonomy-and-docs.md) — run/download/code freely in work folders; plain English docs with glossary
 - [Trader research state](project-trader-research-state.md) — where the research lives, constraints, data traps, to-dos; facts only
 - [Goal: money or abandon](feedback-goal-money-or-abandon.md) — only monetizable paths; give go/no-go per direction; no savings sermons
