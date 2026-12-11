@@ -18,3 +18,5 @@ Detailed findings: [[project-pead-direction]], [[project-momentum-study]], [[pro
 **How to apply:** don't re-propose stock-picking / timing signals (earnings, news, sentiment, momentum tilts, event fast lanes) unless the user brings a genuinely new angle. If they do, test it out-of-sample on another universe before any forward test.
 
 **Update 2026-10-08:** user repositioned the agent as a read-only index *adviser* (not a trader): risk gauge `/risk` (VIX, drawdown, trend, Polymarket, earnings calendar) + `/advice` (reads moomoo account, 1-2 stepwise allocation fixes). Volatility-targeting backtest failed (0/24), so VIX is a gauge only. See [[project-forward-test]] for the Form 4 paper test that still runs.
+
+**从 claude.ai chat 导入（2026-12-11，来源 claude.ai chat）：** 用户有 trade agent 盯多个市场（不做 A 股），不做高频。Nasdaq 量化 agent（SEC、新闻、Polymarket 信号，QQQ 动态配置）没跑赢 QQQ 后，转向美股小盘（参见 [[project-forward-test]]）；只做股票，不做链上。

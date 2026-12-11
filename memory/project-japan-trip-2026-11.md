@@ -26,3 +26,12 @@ Travel MCP trackers (max 5; active after 2026-11-01: #12, #13 (#2 stopped 2026-1
 2026-10-30 09:03 SGT first run: #12 and #13 both null even with exact Google names. Manual unfiltered search_hotels right after (same location, adults=1) did not list either hotel at all: the unfiltered result list changes day to day (hostels/vacation rentals fill it), so the null means the hotel was not in that day's list. With filters (min_rating 4, max_price 260, sort reviews) "Namba Osaka" still listed APA Ekimae Tower at S$215; "Shinsaibashi Osaka hotel" with min_rating 4, max_price 250 did not list Comfort (reason unknown: price above 250, sold out, or ranking). #2 flight S$618 on 10-30.
 
 Related: [[project-todo]], [[project-mcp-servers]], [[reference-notification-channel]].
+
+**从 claude.ai chat 导入（2026-12-11，来源 claude.ai chat）：**
+- 早先的计划：2026-10 中下旬去 7–9 天，东京 / 大阪 / 京都，节奏轻松。
+- 伏见稻荷随想（2026-11-13，用户原话）：
+  - 他们说穿过鸟居就是神界，但更多时候，鸟居后面还是鸟居
+  - 小猫不懂人类的恐惧和敬畏，在神的祭坛上舔毛，于是神有了生命
+  - 我总是想选不一样的路，但就像注定好的一样，你还是会走一开始选的路，而且，永远不缺路人
+  - 在神的面前你无法算计，最好的办法是保持绝对的真诚，然后你才有了参照
+- 这次旅行中京都寺庙和鸟居启发了用户的 AI 治理想法，见 [[project-ai-governance-essay]]。

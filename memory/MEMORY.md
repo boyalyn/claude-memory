@@ -3,7 +3,7 @@
 - [Trader research state](project-trader-research-state.md) — where the research lives, constraints, data traps, to-dos; facts only
 - [Goal: money or abandon](feedback-goal-money-or-abandon.md) — only monetizable paths; give go/no-go per direction; no savings sermons
 - [Notification channel](reference-notification-channel.md) — "jarvis" = tech-digest Telegram bot; creds only on VPS
-- [User profile](user-profile.md) — Python-fluent Chinese speaker, often phone-only, cost/token-conscious; lives at Normanton Park (Kent Ridge)
+- [User profile](user-profile.md) — Python-fluent Chinese speaker, often phone-only, cost/token-conscious; lives at Normanton Park (Kent Ridge); fitness stats, Jarvis/shopping-agent/local-LLM wishes (claude.ai chat)
 - [Working style](feedback-working-style.md) — commit only when asked; report own bugs; real-money caution; evidence over reassurance
 - [Explain data and methods](feedback-explain-data-and-methods.md) — before results: data source/contents/gaps, method step by step, limits; link every public source in the answer; show prompts before testing; dated version names; never call simulated data real
 - [Access & credentials](reference-access-and-credentials.md) — how SSH/GitHub/Telegram/moomoo access works, where secrets live (no values)
@@ -44,6 +44,9 @@
 - [To-do list](project-todo.md) — /todo command, TODO.md in claude-memory/todo, reminders STOPPED 2026-12-09 (all items done, cron disabled)
 - [Housekeeping](project-housekeeping.md) — weekly read-only server report (cron disabled 2026-12-09); "处理周检" flow; lab repo has no remote yet
 - [Flight watch](project-flight-watch.md) — ended 2026-10-26: outbound ticket bought, JL80/JL82 cron removed
-- [Japan trip 2026-11](project-japan-trip-2026-11.md) — 11-08..15; Tokyo Richmond + Kyoto The Gate + return flight booked; Osaka hotel open; trackers #12,#13
+- [Japan trip 2026-11](project-japan-trip-2026-11.md) — 11-08..15; Tokyo Richmond + Kyoto The Gate + return flight booked; Osaka hotel open; trackers #12,#13; Fushimi Inari quotes 11-13
 - [Session recall](project-session-recall.md) — auto session digests (cron, Sonnet; failed 11-25..12-08 on expired login, running again) + SessionStart recent-sessions injection + recall.py search; Mac not covered yet
 - [SN101 rebuilt crowd sync](feedback-sn101-update-crowd.md) — update crowd2.py / judge /snapeval whenever real-crowd findings change; re-check conclusions
+- [Career](user-career.md) — MSD AI ethics & governance specialist, ex-Kaito anti-farming, wants AI governance research + startup, IMDA agentic framework contributor (claude.ai chat)
+- [MSD team move](project-msd-team-move.md) — possible move to policy→runtime controls group; Jason Widjaja (+2), direct boss, Aravind/Puiyan; user's conditions (claude.ai chat)
+- [AI governance essay](project-ai-governance-essay.md) — user's own ideas 11-16..12-08: risk triangle/conflict, accountability, technical vs non-technical control; LinkedIn article (claude.ai chat)
