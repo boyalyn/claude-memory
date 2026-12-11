@@ -38,3 +38,9 @@ metadata:
 
 **2026-12-08**
 - 承担风险的人不一定是 conflict 的双方。例如越狱对抗发生在用户和 model provider 之间，风险却落在第三方身上。
+
+**2026-12-11**（来源：Claude Duet 对话，不是 claude.ai chat）
+- 听了 Jason 的建议后（见 [[project-msd-team-move]]），用户认为 AI 风险三角这篇文章混淆了 AI Safety 和 AI Security：
+  - Safety：让 AI 只在预期范围内做事，不越界。
+  - Security：和攻击者有关，指滥用，或超出预期范围的使用。
+- 正在找相关文献（听说有一篇普林斯顿的文章，具体是哪篇还没确认），并据此修改 LinkedIn 初稿。
