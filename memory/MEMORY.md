@@ -50,3 +50,4 @@
 - [Career](user-career.md) — MSD AI ethics & governance specialist, ex-Kaito anti-farming, wants AI governance research + startup, IMDA agentic framework contributor (claude.ai chat)
 - [MSD team move](project-msd-team-move.md) — possible move to policy→runtime controls group; Jason Widjaja (+2), direct boss, Aravind/Puiyan; user's conditions (claude.ai chat)
 - [AI governance essay](project-ai-governance-essay.md) — user's own ideas 11-16..12-08: risk triangle/conflict, accountability, technical vs non-technical control; LinkedIn article (claude.ai chat)
+- [Bittensor swarm](project-swarm.md) — ~/lab/swarm agent swarm, dry-run only; dashboard tailnet :8450; needs sudo users + key + wallet before real start
