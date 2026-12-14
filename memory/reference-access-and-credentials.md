@@ -13,3 +13,4 @@ No secret is stored in memory or git. Each lives where it is used; a new session
 - **GitHub**: repo boyalyn/nasdaq-event-agent (private), SSH remote. `gh` is authenticated but needs `GH_CONFIG_DIR="$HOME/.config-gh"` because `~/.config` is root-owned.
 - **Trader sudo**: only `/usr/local/sbin/nasdaq-killswitch kill|restore-opend|start-agent`.
 - Project facts and operating notes are in the repo's CLAUDE.md and deploy/DEPLOY.md.
+- **Anthropic API key** (checked 2026-12-14, no need to search again): on boya-server (`ssh boya-server-home`, or `boya-server-external` off LAN) it is in `~/.env` line 1 as `ANTHROPIC_API_KEY=` (prefix `sk-ant-usr-`, not the usual `sk-ant-api03-`; whether it still works was not tested). No other usable API key on that machine: `~/.claude/.credentials.json` holds Claude Code OAuth tokens (`sk-ant-oat01`/`ort01`), not an API key; `~/lab/swarm/.env` has `ANTHROPIC_API_KEY=` empty. Never print the full value in chat; show it masked.
