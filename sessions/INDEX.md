@@ -1,5 +1,6 @@
 # 会话摘要索引（自动生成，勿手改）
 
+- 2026-12-15 [lab] 审核12月15日创业简报 — 以怀疑者身份审了12-15简报：Duet 授权规格建议 drop、Grab 申诉包和 Arena 需 fix、"no trade" pass；未改简报。 (未收尾 3) → sessions/2026-12-15_b42d94de.md
 - 2026-12-14 [lab] 创业简报可行性复核 — 已对 12-14 创业简报做只读可行性复核：Practice 1 判 fix、Main line 判 fix、Low hanging fruit 判 pass、Ledger 候选"放弃是对的"；回复被截断，细节未全。 (未收尾 1) → sessions/2026-12-14_2b3e1e6f.md
 - 2026-12-13 [lab] 每日创业点子简报审核 — 12-13 对当日四个点子做只读审核，结论：1 drop、2 fix、3 fix、4 pass with fixes；未见用户明确决定。 → sessions/2026-12-13_940c63c7.md
 - 2026-12-12 [lab] 创业简报可行性评审 — 12-12 对每日创业简报做只读可行性评审：支票迁移项和 NVDA 交易判 DROP，会议纪要项和 AISI+CLAIM Act 主线判 FIX。 → sessions/2026-12-12_7f88dcef.md
