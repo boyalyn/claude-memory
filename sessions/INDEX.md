@@ -9,7 +9,7 @@
 - 2026-12-10 [lab] 每日创业点子可行性评审 — 用户让 Claude 只读评审 12-10 每日创业点子简报，已给出 AI 购物代理检查（建议并入 12-01 审计）和出口管制筛查（建议放弃）两条结论，后续条目被截断。 → sessions/2026-12-10_2503771a.md
 - 2026-12-09 [lab] 查询服务器内存和CPU — 在 boya-server 上只读运行 free -h 和 nproc，得到内存 15Gi 总量、CPU 4 核。 → sessions/2026-12-09_dbca616a.md
 - 2026-12-09 [lab] 决策大脑GPU成本研究 — 12-09 夜间完成决策大脑 GPU 成本与三层架构研究报告并存档，结论是先不买硬件，先做 $0 实验；尚无购买决定。 (未收尾 3) → sessions/2026-12-09_bb21f80e.md
-- 2026-12-09 [lab] Bittensor swarm 搭建与监工 — SN101 分析后转做 Bittensor swarm，钱包已 live，12-16 04:57 因 Anthropic 余额用完停工，待用户充值并重新部署。 (未收尾 4) → sessions/2026-12-09_b8b32947.md
+- 2026-12-09 [lab] Bittensor 子网调研与 swarm 搭建 — SN101 放弃后搭了 Bittensor 研究 swarm 并切 live 钱包；12-16 06:56 因 Anthropic 余额用完停工，等用户充值并部署。 (未收尾 3) → sessions/2026-12-09_b8b32947.md
 - 2026-12-09 [-tmp-cc-mcp-test-ws-demo] 创建并运行 hello.py — 在 demo 目录创建 hello.py 并用 python3 运行，输出 "hello from muse"，任务已完成。 → sessions/2026-12-09_a719984d.md
 - 2026-12-09 [lab] 每日创业点子简报可行性评审 — 用户让 Claude 只读评审 12-08 每日创业点子简报，Claude 已给出前几条点子的结论（救援 vibe-coding 应用=修改后可做，演唱会票务提醒=放弃），第三条之后输出被截断。 (未收尾 2) → sessions/2026-12-09_38f43bb5.md
 - 2026-12-09 [lab] 每日创业点子简报可行性评审 — 对 12-09 每日创业点子简报做了只读可行性评审，已给出前两个点子的结论（AI agent 责任就绪检查：需修改；agent 可移植性审计：放弃），后续内容在记录中被截断。 (未收尾 2) → sessions/2026-12-09_316bc5cb.md
