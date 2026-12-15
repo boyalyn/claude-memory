@@ -41,3 +41,7 @@ Related: [[project-bittensor]], [[project-sn101-prep]], [[reference-tailscale]],
 - 用户要"openai家的研究员，不同意见碰撞"。选择：独立复核 + 分歧裁决；预算占现有 $5/天。新角色 `rival`：不接普通任务，主管用 `request_recheck(task_id)` 让它在看不到原报告的情况下独立回答同一问题；主管打分时必须写 agreement=agree/partial/disagree，结果写进双方教训和课题证据；rival 开启时课题变 ready 需要一个一致的复核。
 - 需要用户提供：/srv/swarm/.env 里的 OPENAI_API_KEY，和 /srv/swarm/openai.json（model、input、output、cached_input 单价，参见 openai.json.example）。没有则角色不启动、request_recheck 被拒。我没有猜模型名和价格（网上搜索没拿到可靠价格表）。
 - 适配层 swarm/openai_llm.py（chat.completions，Anthropic 风格消息/工具互转）未对真实 API 测试过（没有 key），只有 mock 测试。
+
+## 2026-12-16：真实测试推动 + 精简日报（开发副本）
+- 钱包 live 保护（已部署）：每日烧毁 0.10 / 质押 0.50 TAO、价格冲击 1%、逐条用户批准（approve_spend.sh；--yes 需提案编号+校验码，见 feedback-swarm-spend-approval）。
+- 用户选做：#1 把团队从“读”推向“最小真实测试”：课题吸收 12 个完成任务而 next_step 没变就拒绝 assign_task（须改 next_step：真实测试提案/关闭/STILL READING）；spend 提案必须带 topic + test_design(measure,duration_days,exit_rule,max_loss_tao)；测试到期提醒主管读结果并 record_outcome。#6 日报改为：要你做的决定 / 课题一行一个 / 今天(花费、钱包) / 留意。用户明确不做“额度铺开”（#2）。
