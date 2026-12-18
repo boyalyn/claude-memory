@@ -45,3 +45,7 @@ Related: [[project-bittensor]], [[project-sn101-prep]], [[reference-tailscale]],
 ## 2026-12-16：真实测试推动 + 精简日报（开发副本）
 - 钱包 live 保护（已部署）：每日烧毁 0.10 / 质押 0.50 TAO、价格冲击 1%、逐条用户批准（approve_spend.sh；--yes 需提案编号+校验码，见 feedback-swarm-spend-approval）。
 - 用户选做：#1 把团队从“读”推向“最小真实测试”：课题吸收 12 个完成任务而 next_step 没变就拒绝 assign_task（须改 next_step：真实测试提案/关闭/STILL READING）；spend 提案必须带 topic + test_design(measure,duration_days,exit_rule,max_loss_tao)；测试到期提醒主管读结果并 record_outcome。#6 日报改为：要你做的决定 / 课题一行一个 / 今天(花费、钱包) / 留意。用户明确不做“额度铺开”（#2）。
+
+## 2026-12-18 挖矿口径改变（用户指示）
+- 挖矿不再看"最后一名 UID 收入"，而是找"子网 + 策略"组合，使我们有较大概率（≥0.5）拿到中等偏上排名（前 50%）。开发副本已实现：economics.set_mining_plan / evaluate_mining（新人命中率实测锚定概率，上限 = 命中率 + 0.35；预期净收益 = (p×目标排名日收入×有收入天数 − 运行成本×周期 − burn)/周期），课题 ready 门槛和 phase 门槛都接受 qualified 的挖矿方案（burn 须 ≤ 钱包余额）。未部署。
+- 同日：质押/收益路线用"净日收益率 + 保本本金"（set_route）；phase 规则 = 路线保留 + 保本本金 ≤ 钱包余额（余额读 finance/status.json，30 分钟内，缺失则拒绝）。我之前的监工检查里"路线 0 条"是读错了路径（开发副本），线上有 2 条已排除。
