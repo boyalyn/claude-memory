@@ -1,5 +1,6 @@
 # 会话摘要索引（自动生成，勿手改）
 
+- 2026-12-27 [lab] Bittensor 挖矿 swarm 独立评审 — 12-27 评审 swarm 挖矿点子：最有前景 SN6 Numinous（4/10），仍无可打分的矿工原型，评审已追加到 idea_review.md。 (未收尾 3) → sessions/2026-12-27_956f0d02.md
 - 2026-12-27 [lab] 创业点子简报怀疑式审查 — 用户让 Claude 以怀疑者身份审查 12-27 每日创业点子简报；Claude 判定"第五天不发练习项目"成立，但输出在中途被截断，其余各点子的 verdict 未完整给出。 (未收尾 2) → sessions/2026-12-27_6da3aa6f.md
 - 2026-12-26 [lab] 创业点子简报校验未完成 — 用户要求以怀疑者身份校验 12-26 创业点子简报，但助手只回复"Credit balance is too low"，校验未执行。 (未收尾 1) → sessions/2026-12-26_f6826497.md
 - 2026-12-26 [lab] 评审 Bittensor 矿工 swarm — 已完成首轮独立评审，SN61 RedTeam 相对最有前景（4/10），swarm 尚无矿工代码，用户尚未决定是否让 researcher 做 go/no-go。 (未收尾 2) → sessions/2026-12-26_ac7bb561.md
