@@ -22,7 +22,7 @@
 - 2026-12-13 [lab] 每日创业点子简报审核 — 12-13 对当日四个点子做只读审核，结论：1 drop、2 fix、3 fix、4 pass with fixes；未见用户明确决定。 → sessions/2026-12-13_940c63c7.md
 - 2026-12-12 [lab] 创业简报可行性评审 — 12-12 对每日创业简报做只读可行性评审：支票迁移项和 NVDA 交易判 DROP，会议纪要项和 AISI+CLAIM Act 主线判 FIX。 → sessions/2026-12-12_7f88dcef.md
 - 2026-12-11 [lab] 每日创业点子简报可行性评审 — 12-11 用户让 Claude 只读评审当日创业点子简报，Claude 判定冷链药品检查项目放弃、护照数据处理检查项目修改后并入 12-01 数据泄露审计，评审内容在输出中被截断。 → sessions/2026-12-11_efecc5a7.md
-- 2026-12-11 [lab] 读取并整理记忆文档 — 读完记忆与 CLAUDE.md，更新 Claude Code 至 2.1.345，导入 claude.ai 记忆并两次 sync.sh push 成功；4 处矛盾待用户判断。 (未收尾 3) → sessions/2026-12-11_23cacd80.md
+- 2026-12-11 [lab] 记忆文档整理与同步 — 12-11 读完记忆与 CLAUDE.md，更新 Claude Code 到 2.1.345，把 claude.ai chat 记忆整理进 claude-memory 并两次 push 到 GitHub（最新提交 51580f6）。 (未收尾 3) → sessions/2026-12-11_23cacd80.md
 - 2026-12-10 [lab] 每日创业点子可行性评审 — 用户让 Claude 只读评审 12-10 每日创业点子简报，已给出 AI 购物代理检查（建议并入 12-01 审计）和出口管制筛查（建议放弃）两条结论，后续条目被截断。 → sessions/2026-12-10_2503771a.md
 - 2026-12-09 [lab] 查询服务器内存和CPU — 在 boya-server 上只读运行 free -h 和 nproc，得到内存 15Gi 总量、CPU 4 核。 → sessions/2026-12-09_dbca616a.md
 - 2026-12-09 [lab] 决策大脑GPU成本研究 — 12-09 夜间完成决策大脑 GPU 成本与三层架构研究报告并存档，结论是先不买硬件，先做 $0 实验；尚无购买决定。 (未收尾 3) → sessions/2026-12-09_bb21f80e.md
