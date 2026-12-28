@@ -1,5 +1,6 @@
 # 会话摘要索引（自动生成，勿手改）
 
+- 2026-12-28 [lab] 审阅 12-28 创业点子简报 — 对 12-28 每日创业点子简报做了怀疑式审阅：维持暂停发送 practice project 是对的，主线和 Bitcoin 不交易两项需修改，结论文件未写入。 (未收尾 2) → sessions/2026-12-28_9af4d89d.md
 - 2026-12-27 [lab] Swarm 挖矿想法复审无新增 — 12-27 21:21 复审 Bittensor 挖矿 swarm，自上次评审（12-27 09:22）后无新产出，未追加 idea_review.md。 → sessions/2026-12-27_e8dea1ef.md
 - 2026-12-27 [lab] Swarm 挖矿评审无新产出 — 12-27 15:21 按要求复审 Bittensor 挖矿 swarm，自 09:40 上次评审后无新产出，未追加评审。 (未收尾 2) → sessions/2026-12-27_983e56fe.md
 - 2026-12-27 [lab] Bittensor 挖矿 swarm 独立评审 — 12-27 评审 swarm 挖矿点子：最有前景 SN6 Numinous（4/10），仍无可打分的矿工原型，评审已追加到 idea_review.md。 (未收尾 3) → sessions/2026-12-27_956f0d02.md
