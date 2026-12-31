@@ -1,6 +1,7 @@
 # 会话摘要索引（自动生成，勿手改）
 
 - 2026-12-31 [lab] Swarm 评审无新产出 — 12-31 例行评审 Bittensor mining swarm：自上次评审（12-30 09:21）后无新产出，未追加 idea_review.md，swarm 自 12-30 起停摆。 (未收尾 1) → sessions/2026-12-31_9c4f89c9.md
+- 2026-12-31 [lab] Swarm 挖矿想法复审无新增 — 12-31 21:21 复审 Bittensor 挖矿 swarm：自 12-30 09:21 上次评审后无新想法或原型，未追加 idea_review.md。 → sessions/2026-12-31_6c7ee640.md
 - 2026-12-31 [lab] 每日创业简报验证未完成 — 用户请求以怀疑者角度验证 12-31 创业简报，但助手只回复"Credit balance is too low"，未产出任何验证结论。 (未收尾 1) → sessions/2026-12-31_560f2da2.md
 - 2026-12-31 [lab] Bittensor swarm 评审无新产出 — 12-31 15:21 按要求评审 Bittensor mining swarm，发现自上次评审后无新内容，未追加 idea_review.md。 → sessions/2026-12-31_08162e22.md
 - 2026-12-30 [lab] 创业简报验证未完成 — 用户要求以怀疑者身份验证 12-30 的每日创业点子简报，但助手只回复"Credit balance is too low"，验证未执行。 (未收尾 1) → sessions/2026-12-30_b04c39b9.md
