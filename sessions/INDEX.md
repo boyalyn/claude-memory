@@ -1,5 +1,6 @@
 # 会话摘要索引（自动生成，勿手改）
 
+- 2027-01-02 [lab] Bittensor 挖矿 swarm 复审 — 01-02 复审 swarm 无新内容：swarm 自 01-01 17:50 UTC 已停（72 小时未分配 miner-prototype 任务触发 mining mandate broken），未追加 idea_review.md。 (未收尾 1) → sessions/2027-01-02_f17157ba.md
 - 2027-01-02 [lab] 创业日报 skeptic 验证未完成 — 01-02 用户要求以 skeptic 身份校验当日创业点子简报，但助手只回复 "Credit balance is too low"，校验没有做。 (未收尾 1) → sessions/2027-01-02_eb7d7de8.md
 - 2027-01-02 [lab] Bittensor swarm 评审无新内容 — 01-02 09:21 复查 Bittensor 挖矿 swarm，自 12-30 09:21 上次评审后无新内容，swarm 已于 01-01 17:50 自动停摆，未追加 idea_review.md。 (未收尾 1) → sessions/2027-01-02_a321ab33.md
 - 2027-01-01 [lab] Swarm 挖矿想法复审（无新内容） — 01-01 15:21 复审 Bittensor 挖矿 swarm：自 12-30 09:21 上次评审后无新想法、无新原型，未追加 idea_review.md。 → sessions/2027-01-01_6abf9240.md
