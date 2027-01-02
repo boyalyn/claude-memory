@@ -1,6 +1,7 @@
 # 会话摘要索引（自动生成，勿手改）
 
 - 2027-01-02 [lab] 创业日报 skeptic 验证未完成 — 01-02 用户要求以 skeptic 身份校验当日创业点子简报，但助手只回复 "Credit balance is too low"，校验没有做。 (未收尾 1) → sessions/2027-01-02_eb7d7de8.md
+- 2027-01-02 [lab] Bittensor swarm 评审无新内容 — 01-02 09:21 复查 Bittensor 挖矿 swarm，自 12-30 09:21 上次评审后无新内容，swarm 已于 01-01 17:50 自动停摆，未追加 idea_review.md。 (未收尾 1) → sessions/2027-01-02_a321ab33.md
 - 2027-01-01 [lab] Swarm 挖矿想法复审（无新内容） — 01-01 15:21 复审 Bittensor 挖矿 swarm：自 12-30 09:21 上次评审后无新想法、无新原型，未追加 idea_review.md。 → sessions/2027-01-01_6abf9240.md
 - 2027-01-01 [lab] Swarm 挖矿评审无新产出 — 01-01 09:21 复查 Bittensor 挖矿 swarm：自上次评审（2026-12-30 09:21）无新产出，swarm 因 budget_stop 停摆，未追加 idea_review.md。 (未收尾 1) → sessions/2027-01-01_5458a84b.md
 - 2027-01-01 [lab] 创业点子简报校验未完成 — 用户要求对 2027-01-01 每日创业点子简报做怀疑式校验，但助手只回复"Credit balance is too low"，未产出任何校验结果。 (未收尾 1) → sessions/2027-01-01_529f4bfe.md
